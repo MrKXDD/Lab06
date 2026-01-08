@@ -1,0 +1,39 @@
+h1 {
+  background-color: lightgrey;
+  width: 85%;
+  height: 100px;
+  padding-top: 50px;
+  padding-left: 15px;
+  margin-left: 50px;
+}
+nav a.active {
+  font-weight: 700;
+  text-decoration: none;
+  color: aliceblue;
+}
+nav a {
+  color: lightgreen;
+  text-decoration: none;
+}
+nav {
+  margin-left: 50px;
+  margin-top: 40px;
+  background-color: grey;
+  width: 85%;
+  padding-left: 15px;
+  padding-top: 15px;
+  height: 35px;
+}
+#Footer {
+  color: gray;
+  text-align: center;
+}
+ul{
+  margin-left: 50px;
+}
+#SyntaxTopic{
+  margin-left: 50px;
+}
+#StuDetail{
+    margin-left: 50px;
+}

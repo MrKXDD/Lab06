@@ -1,0 +1,16 @@
+<%- include("partials/header", { title, activePage }) %>
+  <link rel="stylesheet" href="/style.css">
+    <h1>
+        <%= title %>
+    </h1>
+    <ul>
+        <% students.forEach(s=> { %>
+            <li>
+                <a href="/students/<%= s.id %>">
+                    <%= s.name %>
+                </a>
+                — <%= s.major %>
+            </li>
+            <% }) %>
+    </ul>
+    <%- include("partials/footer") %>

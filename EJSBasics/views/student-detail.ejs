@@ -1,0 +1,25 @@
+<%- include("partials/header", { title, activePage }) %>
+    <link rel="stylesheet" href="/style.css">
+    <h1>
+        <%= title %>
+    </h1>
+    <div id="StuDetail">
+        <% if (!student) { %>
+            <p>❌ Student not found.</p>
+            <p><a href="/students">Back to list</a></p>
+    </div>
+    <% } else { %>
+        <div id="StuDetail">
+            <h2>
+                <%= student.name %>
+            </h2>
+            <p><strong>ID:</strong>
+                <%= student.id %>
+            </p>
+            <p><strong>Major:</strong>
+                <%= student.major %>
+            </p>
+            <p><a href="/students">Back to list</a></p>
+            <% } %>
+                <%- include("partials/footer") %>
+        </div>
